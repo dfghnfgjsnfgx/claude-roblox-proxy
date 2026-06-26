@@ -1,0 +1,15 @@
+{
+  "name": "claude-roblox-proxy",
+  "version": "1.0.0",
+  "description": "Serveur proxy pour connecter Roblox à l'API Claude d'Anthropic",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
